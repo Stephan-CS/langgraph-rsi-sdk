@@ -1,0 +1,30 @@
+# Local environment files and the shared example
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data and SQLite databases
+private/
+*.sqlite*
+*.db
+*.db-*
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Editors and macOS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
